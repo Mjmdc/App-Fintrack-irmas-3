@@ -1,11 +1,13 @@
 // FinTrack (Edição Mobile + Chat Sync) — Service Worker 100% Offline-First e Relativo ao Scope
-const CACHE_NAME = 'fintrack-irmas-v1-cache-1';
+const CACHE_NAME = 'fintrack-irmas-v1-cache-2';
 const CORE_ASSET_PATHS = [
   './',
   './index.html',
   './manifest.json',
+  './logo.svg',
   './icon-192.png',
   './icon-512.png',
+  './icon-maskable-512.png',
   './vendor/tailwind.js',
   './vendor/chart.umd.min.js',
   './vendor/xlsx.full.min.js',

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="FinTrack Pro">
+  <rect x="14" y="14" width="484" height="484" rx="96" fill="#151921" stroke="#2E3542" stroke-width="14"/>
+  <!-- Linha 1 -->
+  <line x1="84" y1="114" x2="294" y2="114" stroke="#4A5464" stroke-width="16" stroke-linecap="round"/>
+  <line x1="330" y1="114" x2="366" y2="114" stroke="#22C55E" stroke-width="16" stroke-linecap="round"/>
+  <line x1="398" y1="114" x2="430" y2="114" stroke="#EF4444" stroke-width="16" stroke-linecap="round"/>
+  <!-- Linha 2 -->
+  <line x1="84" y1="162" x2="274" y2="162" stroke="#4A5464" stroke-width="16" stroke-linecap="round"/>
+  <line x1="330" y1="162" x2="366" y2="162" stroke="#22C55E" stroke-width="16" stroke-linecap="round"/>
+  <line x1="398" y1="162" x2="430" y2="162" stroke="#EF4444" stroke-width="16" stroke-linecap="round"/>
+  <!-- Símbolo R$ (linhas 3-5 esquerda) -->
+  <text x="80" y="308" fill="#F5A623" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-weight="800" font-size="146" letter-spacing="-4">R$</text>
+  <!-- Linhas 3, 4 e 5 direita -->
+  <line x1="330" y1="210" x2="430" y2="210" stroke="#4A5464" stroke-width="16" stroke-linecap="round"/>
+  <line x1="330" y1="258" x2="430" y2="258" stroke="#4A5464" stroke-width="16" stroke-linecap="round"/>
+  <line x1="330" y1="306" x2="430" y2="306" stroke="#4A5464" stroke-width="16" stroke-linecap="round"/>
+  <!-- Linha 6 -->
+  <line x1="84" y1="354" x2="294" y2="354" stroke="#4A5464" stroke-width="16" stroke-linecap="round"/>
+  <line x1="330" y1="354" x2="366" y2="354" stroke="#22C55E" stroke-width="16" stroke-linecap="round"/>
+  <line x1="398" y1="354" x2="430" y2="354" stroke="#EF4444" stroke-width="16" stroke-linecap="round"/>
+  <!-- Linha 7 -->
+  <line x1="84" y1="402" x2="366" y2="402" stroke="#4A5464" stroke-width="16" stroke-linecap="round"/>
+  <line x1="398" y1="402" x2="430" y2="402" stroke="#EF4444" stroke-width="16" stroke-linecap="round"/>
+</svg>
