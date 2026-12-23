@@ -42,7 +42,7 @@
     };
   </script>
   <style>
-    /* ==================== SEMANTIC DESIGN TOKENS (DARK & LIGHT + 4 PALETTES) ==================== */
+    /* ==================== SEMANTIC DESIGN TOKENS (DARK & LIGHT + 8 PALETTES) ==================== */
     :root, html.dark {
       --bg: #08090B;
       --surface: #13161B;
@@ -209,6 +209,134 @@
       --accent-text: #354F52;
       --accent-soft: rgba(82, 121, 111, 0.14);
       --accent-border: rgba(82, 121, 111, 0.40);
+    }
+
+    /* Palette Preset 5: Meia-Noite Índigo (indigo) */
+    html.dark[data-palette="indigo"] {
+      --bg: #07080F;
+      --surface: #111322;
+      --surface-2: #181B2E;
+      --bg-input: #0B0D18;
+      --bg-header: rgba(8, 9, 17, 0.94);
+      --bg-dot: #1C2036;
+      --border: #252A44;
+      --border-strong: #353C60;
+      --accent: #818CF8;
+      --accent-ink: #0B0D1F;
+      --accent-text: #A5B4FC;
+      --accent-soft: rgba(129, 140, 248, 0.16);
+      --accent-border: rgba(129, 140, 248, 0.44);
+    }
+    html.light[data-palette="indigo"] {
+      --bg: #F3F4FA;
+      --surface: #FFFFFF;
+      --surface-2: #EAEDFA;
+      --bg-input: #F7F8FD;
+      --bg-header: rgba(255, 255, 255, 0.95);
+      --bg-dot: #C9CEE8;
+      --border: #D8DDF0;
+      --border-strong: #B8C0E2;
+      --accent: #4F46E5;
+      --accent-ink: #FFFFFF;
+      --accent-text: #4338CA;
+      --accent-soft: rgba(79, 70, 229, 0.12);
+      --accent-border: rgba(79, 70, 229, 0.38);
+    }
+
+    /* Palette Preset 6: Oceano Ciano (cyan) */
+    html.dark[data-palette="cyan"] {
+      --bg: #050B0E;
+      --surface: #0D171C;
+      --surface-2: #132129;
+      --bg-input: #081115;
+      --bg-header: rgba(6, 13, 17, 0.94);
+      --bg-dot: #162831;
+      --border: #1E333E;
+      --border-strong: #2B4856;
+      --accent: #22D3EE;
+      --accent-ink: #04161A;
+      --accent-text: #67E8F9;
+      --accent-soft: rgba(34, 211, 238, 0.15);
+      --accent-border: rgba(34, 211, 238, 0.42);
+    }
+    html.light[data-palette="cyan"] {
+      --bg: #F0F7F9;
+      --surface: #FFFFFF;
+      --surface-2: #E4F2F6;
+      --bg-input: #F5FAFC;
+      --bg-header: rgba(255, 255, 255, 0.95);
+      --bg-dot: #BED9E2;
+      --border: #CFE3EA;
+      --border-strong: #A9CEDA;
+      --accent: #0891B2;
+      --accent-ink: #FFFFFF;
+      --accent-text: #0E7490;
+      --accent-soft: rgba(8, 145, 178, 0.13);
+      --accent-border: rgba(8, 145, 178, 0.40);
+    }
+
+    /* Palette Preset 7: Terracota Quente (terracotta) */
+    html.dark[data-palette="terracotta"] {
+      --bg: #0D0806;
+      --surface: #1A120E;
+      --surface-2: #241914;
+      --bg-input: #120C09;
+      --bg-header: rgba(14, 9, 7, 0.94);
+      --bg-dot: #2E1F18;
+      --border: #38261E;
+      --border-strong: #4D352A;
+      --accent: #FB923C;
+      --accent-ink: #1C0D05;
+      --accent-text: #FDBA74;
+      --accent-soft: rgba(251, 146, 60, 0.16);
+      --accent-border: rgba(251, 146, 60, 0.44);
+    }
+    html.light[data-palette="terracotta"] {
+      --bg: #FAF5F2;
+      --surface: #FFFFFF;
+      --surface-2: #F6ECE6;
+      --bg-input: #FDF9F7;
+      --bg-header: rgba(255, 255, 255, 0.95);
+      --bg-dot: #E2CEC3;
+      --border: #EAD8CE;
+      --border-strong: #D9BDB0;
+      --accent: #C2410C;
+      --accent-ink: #FFFFFF;
+      --accent-text: #9A3412;
+      --accent-soft: rgba(194, 65, 12, 0.12);
+      --accent-border: rgba(194, 65, 12, 0.38);
+    }
+
+    /* Palette Preset 8: Papel Minimal (mono) */
+    html.dark[data-palette="mono"] {
+      --bg: #09090B;
+      --surface: #141417;
+      --surface-2: #1D1D22;
+      --bg-input: #0E0E11;
+      --bg-header: rgba(10, 10, 12, 0.94);
+      --bg-dot: #232329;
+      --border: #27272E;
+      --border-strong: #3A3A44;
+      --accent: #E2E8F0;
+      --accent-ink: #09090B;
+      --accent-text: #F1F5F9;
+      --accent-soft: rgba(226, 232, 240, 0.14);
+      --accent-border: rgba(226, 232, 240, 0.38);
+    }
+    html.light[data-palette="mono"] {
+      --bg: #F4F4F5;
+      --surface: #FFFFFF;
+      --surface-2: #ECECEF;
+      --bg-input: #FAFAFB;
+      --bg-header: rgba(255, 255, 255, 0.95);
+      --bg-dot: #D4D4D8;
+      --border: #E4E4E7;
+      --border-strong: #C4C4CC;
+      --accent: #18181B;
+      --accent-ink: #FAFAFA;
+      --accent-text: #18181B;
+      --accent-soft: rgba(24, 24, 27, 0.10);
+      --accent-border: rgba(24, 24, 27, 0.34);
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -462,6 +590,139 @@
     html.dark .border-borderSubtle, html.dark .border-borderSubtle\/80, html.dark .border-borderSubtle\/70 { border-color: var(--border) !important; }
     html.dark .hover\:bg-slate-700:hover { background-color: var(--border-strong) !important; }
     html.dark #toast { background-color: var(--surface) !important; border-color: var(--accent-border) !important; color: var(--text) !important; }
+
+    /* Custom Theme Studio (Antigravity-style live semantic overrides) */
+    html[data-custom-theme="1"] body { color: var(--text); }
+    html[data-custom-theme="1"] .bg-card { background-color: var(--surface) !important; box-shadow: var(--card-shadow); }
+    html[data-custom-theme="1"] .bg-slate-900,
+    html[data-custom-theme="1"] .bg-slate-900\/90,
+    html[data-custom-theme="1"] .bg-slate-900\/80,
+    html[data-custom-theme="1"] .bg-slate-900\/75,
+    html[data-custom-theme="1"] .bg-slate-900\/70,
+    html[data-custom-theme="1"] .bg-slate-900\/60,
+    html[data-custom-theme="1"] .bg-slate-900\/50 { background-color: var(--bg-input) !important; }
+    html[data-custom-theme="1"] .bg-slate-800,
+    html[data-custom-theme="1"] .bg-slate-800\/90,
+    html[data-custom-theme="1"] .bg-slate-800\/80,
+    html[data-custom-theme="1"] .bg-slate-800\/70,
+    html[data-custom-theme="1"] .bg-slate-700 { background-color: var(--surface-2) !important; color: var(--text) !important; }
+    html[data-custom-theme="1"] .border-borderSubtle,
+    html[data-custom-theme="1"] .border-borderSubtle\/80,
+    html[data-custom-theme="1"] .border-borderSubtle\/70 { border-color: var(--border) !important; }
+    html[data-custom-theme="1"] .hover\:bg-slate-700:hover { background-color: var(--border-strong) !important; }
+    html[data-custom-theme="1"] .text-white,
+    html[data-custom-theme="1"] .text-slate-100,
+    html[data-custom-theme="1"] .text-slate-200 { color: var(--text) !important; }
+    html[data-custom-theme="1"] .text-slate-300 { color: var(--text-secondary) !important; }
+    html[data-custom-theme="1"] .text-slate-400,
+    html[data-custom-theme="1"] .text-slate-500 { color: var(--text-muted) !important; }
+    html[data-custom-theme="1"] .text-emerald-300,
+    html[data-custom-theme="1"] .text-emerald-400,
+    html[data-custom-theme="1"] .text-emerald-400\/90 { color: var(--positive-text, var(--positive)) !important; }
+    html[data-custom-theme="1"] .text-rose-300,
+    html[data-custom-theme="1"] .text-rose-400,
+    html[data-custom-theme="1"] .text-rose-400\/90 { color: var(--negative-text, var(--negative)) !important; }
+    html[data-custom-theme="1"] .bg-emerald-500\/15 { background-color: var(--positive-soft) !important; }
+    html[data-custom-theme="1"] .bg-rose-500\/15 { background-color: var(--negative-soft) !important; }
+    html[data-custom-theme="1"] .bg-emerald-600.text-white,
+    html[data-custom-theme="1"] .bg-sky-600.text-white,
+    html[data-custom-theme="1"] .bg-indigo-600.text-white,
+    html[data-custom-theme="1"] .bg-rose-600.text-white,
+    html[data-custom-theme="1"] .bg-emerald-600,
+    html[data-custom-theme="1"] .bg-sky-600,
+    html[data-custom-theme="1"] .bg-indigo-600,
+    html[data-custom-theme="1"] .bg-rose-600 { color: #FFFFFF !important; }
+    html[data-custom-theme="1"] .bg-emerald-600 { background-color: var(--positive) !important; color: var(--positive-ink, #FFFFFF) !important; }
+    html[data-custom-theme="1"] .bg-rose-600 { background-color: var(--negative) !important; color: var(--negative-ink, #FFFFFF) !important; }
+    html[data-custom-theme="1"] input,
+    html[data-custom-theme="1"] select,
+    html[data-custom-theme="1"] textarea { color: var(--text) !important; }
+    html[data-custom-theme="1"] #toast { background-color: var(--surface) !important; color: var(--text) !important; border-color: var(--accent-border) !important; }
+
+    /* Antigravity Color Wheel Studio Controls */
+    .cw-stage {
+      position: relative;
+      width: 204px;
+      height: 204px;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .cw-canvas {
+      width: 204px;
+      height: 204px;
+      border-radius: 9999px;
+      cursor: crosshair;
+      display: block;
+      box-shadow: inset 0 0 0 1px var(--border-strong), 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+    .cw-reticle {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      border-radius: 9999px;
+      border: 2.5px solid #FFFFFF;
+      box-shadow: 0 0 0 1.5px rgba(0, 0, 0, 0.65), 0 2px 8px rgba(0, 0, 0, 0.45);
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      transition: transform 0.06s ease;
+    }
+    .cw-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 14px;
+      border-radius: 9999px;
+      border: 1px solid var(--border-strong);
+      outline: none;
+      cursor: pointer;
+    }
+    .cw-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      border: 2.5px solid rgba(15, 23, 42, 0.85);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      cursor: pointer;
+    }
+    .cw-slider::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      border: 2.5px solid rgba(15, 23, 42, 0.85);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      cursor: pointer;
+    }
+    .ct-role-btn {
+      transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+    }
+    .ct-role-btn:active { transform: scale(0.98); }
+    .ct-role-btn.ct-role-active {
+      border-color: var(--accent) !important;
+      background: var(--accent-soft) !important;
+      box-shadow: 0 0 0 1px var(--accent-border);
+    }
+    .ct-color-native {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 38px;
+      height: 38px;
+      padding: 0;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      background: transparent;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .ct-color-native::-webkit-color-swatch-wrapper { padding: 0; }
+    .ct-color-native::-webkit-color-swatch { border: none; border-radius: 9px; }
+    .ct-color-native::-moz-color-swatch { border: none; border-radius: 9px; }
+    #customThemeStudioChevron { transition: transform 0.2s ease; }
+    #customThemeStudioChevron.open { transform: rotate(180deg); }
 
     /* Clean Print Stylesheet */
     @media print {
@@ -1414,6 +1675,140 @@
                   <div class="text-[10px] text-slate-400">Clássico</div>
                 </div>
               </button>
+              <button type="button" data-palette-pick="indigo" class="palette-card text-left p-2.5 rounded-xl bg-slate-900 border border-borderSubtle transition flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full shrink-0 border border-white/20" style="background: linear-gradient(135deg, #818CF8 50%, #111322 50%)"></span>
+                <div class="min-w-0">
+                  <div class="text-xs font-bold text-white truncate">Meia-Noite Índigo</div>
+                  <div class="text-[10px] text-slate-400">Antigravity</div>
+                </div>
+              </button>
+              <button type="button" data-palette-pick="cyan" class="palette-card text-left p-2.5 rounded-xl bg-slate-900 border border-borderSubtle transition flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full shrink-0 border border-white/20" style="background: linear-gradient(135deg, #22D3EE 50%, #0D171C 50%)"></span>
+                <div class="min-w-0">
+                  <div class="text-xs font-bold text-white truncate">Oceano Ciano</div>
+                  <div class="text-[10px] text-slate-400">Fresco &amp; limpo</div>
+                </div>
+              </button>
+              <button type="button" data-palette-pick="terracotta" class="palette-card text-left p-2.5 rounded-xl bg-slate-900 border border-borderSubtle transition flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full shrink-0 border border-white/20" style="background: linear-gradient(135deg, #FB923C 50%, #1A120E 50%)"></span>
+                <div class="min-w-0">
+                  <div class="text-xs font-bold text-white truncate">Terracota Quente</div>
+                  <div class="text-[10px] text-slate-400">Acolhedor</div>
+                </div>
+              </button>
+              <button type="button" data-palette-pick="mono" class="palette-card text-left p-2.5 rounded-xl bg-slate-900 border border-borderSubtle transition flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full shrink-0 border border-white/20" style="background: linear-gradient(135deg, #E2E8F0 50%, #141417 50%)"></span>
+                <div class="min-w-0">
+                  <div class="text-xs font-bold text-white truncate">Papel Minimal</div>
+                  <div class="text-[10px] text-slate-400">Monocromático</div>
+                </div>
+              </button>
+            </div>
+
+            <!-- Estúdio de Tema & Roda de Cores (estilo Antigravity) -->
+            <div id="customThemeStudio" class="pt-3 border-t border-borderSubtle">
+              <button id="btnToggleCustomThemeStudio" type="button" aria-expanded="false" class="w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800/80 border border-borderSubtle transition text-left">
+                <div class="min-w-0 flex items-center gap-2.5">
+                  <span class="w-7 h-7 rounded-lg shrink-0 flex items-center justify-center border border-white/15" style="background: conic-gradient(from 0deg, #F472B6, #FB923C, #FACC15, #22C55E, #22D3EE, #818CF8, #F472B6);"></span>
+                  <div class="min-w-0">
+                    <div class="text-xs font-bold text-white flex items-center gap-1.5">
+                      <span>🎨 Personalizar Cores</span>
+                      <span id="ctStudioStatusBadge" class="font-mono-num text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 border border-borderSubtle">Preset</span>
+                    </div>
+                    <div class="text-[10px] text-slate-400 truncate">Roda de cores, brilho, Hex e contraste automático</div>
+                  </div>
+                </div>
+                <span id="customThemeStudioChevron" class="text-slate-400 text-xs shrink-0">▼</span>
+              </button>
+
+              <div id="customThemeStudioBody" class="hidden mt-2.5 rounded-2xl bg-slate-900/60 border border-borderSubtle p-3 space-y-3">
+                <!-- Toggle & Reset -->
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <label class="inline-flex items-center gap-2 cursor-pointer select-none min-h-[36px]">
+                    <input id="chkCustomThemeEnabled" type="checkbox" class="w-4 h-4 accent-[var(--accent)] rounded" />
+                    <span class="text-xs font-semibold text-white">Usar cores personalizadas</span>
+                  </label>
+                  <button id="btnResetCustomTheme" type="button" class="px-2.5 py-1.5 min-h-[34px] rounded-xl bg-slate-800 hover:bg-slate-700 border border-borderSubtle text-[11px] font-semibold text-slate-200 transition">↺ Resetar pro Preset</button>
+                </div>
+
+                <!-- Mini Live Preview + WCAG Contrast Badge -->
+                <div id="ctPreviewCard" class="rounded-xl border p-2.5 space-y-2 transition-colors" style="background: var(--surface); border-color: var(--border);">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span id="ctPreviewAccentDot" class="w-2.5 h-2.5 rounded-full shrink-0" style="background: var(--accent);"></span>
+                      <span class="text-[11px] font-bold truncate" style="color: var(--text);">Preview ao vivo</span>
+                    </div>
+                    <span id="ctContrastBadge" class="font-mono-num text-[9px] font-bold px-1.5 py-0.5 rounded border" style="background: var(--accent-soft); color: var(--accent-text); border-color: var(--accent-border);">AAA</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-1.5">
+                    <span class="font-mono-num text-[10px] font-bold px-2 py-0.5 rounded-lg" style="background: var(--positive-soft); color: var(--positive-text, var(--positive));">+ R$ 1.250</span>
+                    <span class="font-mono-num text-[10px] font-bold px-2 py-0.5 rounded-lg" style="background: var(--negative-soft); color: var(--negative-text, var(--negative));">- R$ 320</span>
+                    <span class="font-mono-num text-[10px] font-bold px-2 py-0.5 rounded-lg" style="background: var(--accent); color: var(--accent-ink);">Destaque</span>
+                  </div>
+                </div>
+
+                <!-- Semantic Role Pickers -->
+                <div class="space-y-1.5">
+                  <div class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider">Escolha o papel para editar na roda</div>
+                  <div id="ctRoleGrid" class="grid grid-cols-2 gap-1.5">
+                    <button type="button" data-ct-role="accent" class="ct-role-btn ct-role-active text-left px-2.5 py-2 rounded-xl bg-slate-900 border border-borderSubtle flex items-center gap-2 min-w-0">
+                      <span id="ctSwatch-accent" class="w-5 h-5 rounded-md shrink-0 border border-white/25"></span>
+                      <div class="min-w-0">
+                        <div class="text-[11px] font-bold text-white truncate">Acento</div>
+                        <div id="ctHexLbl-accent" class="font-mono-num text-[9px] text-slate-400 truncate">#F472B6</div>
+                      </div>
+                    </button>
+                    <button type="button" data-ct-role="bg" class="ct-role-btn text-left px-2.5 py-2 rounded-xl bg-slate-900 border border-borderSubtle flex items-center gap-2 min-w-0">
+                      <span id="ctSwatch-bg" class="w-5 h-5 rounded-md shrink-0 border border-white/25"></span>
+                      <div class="min-w-0">
+                        <div class="text-[11px] font-bold text-white truncate">Fundo</div>
+                        <div id="ctHexLbl-bg" class="font-mono-num text-[9px] text-slate-400 truncate">#0C090B</div>
+                      </div>
+                    </button>
+                    <button type="button" data-ct-role="surface" class="ct-role-btn text-left px-2.5 py-2 rounded-xl bg-slate-900 border border-borderSubtle flex items-center gap-2 min-w-0">
+                      <span id="ctSwatch-surface" class="w-5 h-5 rounded-md shrink-0 border border-white/25"></span>
+                      <div class="min-w-0">
+                        <div class="text-[11px] font-bold text-white truncate">Superfície</div>
+                        <div id="ctHexLbl-surface" class="font-mono-num text-[9px] text-slate-400 truncate">#171216</div>
+                      </div>
+                    </button>
+                    <button type="button" data-ct-role="positive" class="ct-role-btn text-left px-2.5 py-2 rounded-xl bg-slate-900 border border-borderSubtle flex items-center gap-2 min-w-0">
+                      <span id="ctSwatch-positive" class="w-5 h-5 rounded-md shrink-0 border border-white/25"></span>
+                      <div class="min-w-0">
+                        <div class="text-[11px] font-bold text-white truncate">Positivo</div>
+                        <div id="ctHexLbl-positive" class="font-mono-num text-[9px] text-slate-400 truncate">#22C55E</div>
+                      </div>
+                    </button>
+                    <button type="button" data-ct-role="negative" class="ct-role-btn col-span-2 text-left px-2.5 py-2 rounded-xl bg-slate-900 border border-borderSubtle flex items-center gap-2 min-w-0">
+                      <span id="ctSwatch-negative" class="w-5 h-5 rounded-md shrink-0 border border-white/25"></span>
+                      <div class="min-w-0">
+                        <div class="text-[11px] font-bold text-white truncate">Negativo / Gasto</div>
+                        <div id="ctHexLbl-negative" class="font-mono-num text-[9px] text-slate-400 truncate">#EF4444</div>
+                      </div>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Interactive Color Wheel + Lightness Slider + Native Color + Hex -->
+                <div class="flex flex-col items-center gap-3 pt-1">
+                  <div id="colorWheelStage" class="cw-stage">
+                    <canvas id="colorWheelCanvas" width="204" height="204" class="cw-canvas" aria-label="Roda de cores interativa"></canvas>
+                    <div id="colorWheelReticle" class="cw-reticle" style="left:50%; top:50%;"></div>
+                  </div>
+                  <div class="w-full space-y-2">
+                    <div class="flex items-center justify-between text-[10px]">
+                      <span class="font-semibold text-slate-400">Luminosidade (<span id="ctActiveRoleName" class="accent-text font-bold">Acento / Destaque</span>)</span>
+                      <span id="ctLightnessLabel" class="font-mono-num font-bold text-slate-300">70%</span>
+                    </div>
+                    <input id="colorWheelLightness" type="range" min="4" max="96" value="70" class="cw-slider" aria-label="Luminosidade da cor" />
+                  </div>
+                  <div class="w-full flex items-center gap-2">
+                    <input id="ctColorNative" type="color" value="#F472B6" class="ct-color-native shrink-0" title="Seletor nativo de cor" />
+                    <input id="ctHexInput" type="text" maxlength="7" spellcheck="false" autocomplete="off" value="#F472B6" placeholder="#RRGGBB" class="flex-1 min-w-0 font-mono-num uppercase bg-slate-900 border border-borderSubtle rounded-xl px-3 py-2 min-h-[38px] text-white text-sm focus:outline-none focus:border-[var(--accent)]" aria-label="Código hexadecimal da cor" />
+                    <span id="ctRoleContrastPill" class="shrink-0 font-mono-num text-[10px] font-bold px-2 py-2 rounded-xl bg-slate-800 border border-borderSubtle text-slate-300" title="Contraste WCAG">--:1</span>
+                  </div>
+                </div>
+              </div>
             </div>
 
             <!-- Density Mode -->
@@ -2019,8 +2414,95 @@
       evolution: 'Evolução Mensal (Ano)',
       terceiros: 'Acertos do Mês (Terceiros)'
     };
-    const VALID_PALETTES = ['amber', 'emerald', 'rose', 'sage'];
+    const VALID_PALETTES = ['rose', 'emerald', 'sage', 'amber', 'indigo', 'cyan', 'terracotta', 'mono'];
+    const PALETTE_PRESETS = {
+      rose: {
+        label: 'Rosé Suave', sub: 'Editorial',
+        swatch: 'linear-gradient(135deg, #F472B6 50%, #171216 50%)',
+        dark:  { bg: '#0C090B', surface: '#171216', accent: '#F472B6', positive: '#22C55E', negative: '#EF4444' },
+        light: { bg: '#FAF5F7', surface: '#FFFFFF', accent: '#DB2777', positive: '#16A34A', negative: '#DC2626' }
+      },
+      emerald: {
+        label: 'Grafite Esmeralda', sub: 'Foco & clareza',
+        swatch: 'linear-gradient(135deg, #10B981 50%, #111816 50%)',
+        dark:  { bg: '#070B0A', surface: '#111816', accent: '#10B981', positive: '#22C55E', negative: '#EF4444' },
+        light: { bg: '#F1F5F3', surface: '#FFFFFF', accent: '#059669', positive: '#16A34A', negative: '#DC2626' }
+      },
+      sage: {
+        label: 'Sálvia Minimalista', sub: 'Orgânico',
+        swatch: 'linear-gradient(135deg, #84A98C 50%, #131815 50%)',
+        dark:  { bg: '#0A0D0B', surface: '#131815', accent: '#84A98C', positive: '#22C55E', negative: '#EF4444' },
+        light: { bg: '#F4F6F4', surface: '#FFFFFF', accent: '#52796F', positive: '#16A34A', negative: '#DC2626' }
+      },
+      amber: {
+        label: 'Terminal Âmbar', sub: 'Clássico',
+        swatch: 'linear-gradient(135deg, #F5A623 50%, #13161B 50%)',
+        dark:  { bg: '#08090B', surface: '#13161B', accent: '#F5A623', positive: '#22C55E', negative: '#EF4444' },
+        light: { bg: '#F3F4F6', surface: '#FFFFFF', accent: '#D97706', positive: '#16A34A', negative: '#DC2626' }
+      },
+      indigo: {
+        label: 'Meia-Noite Índigo', sub: 'Antigravity',
+        swatch: 'linear-gradient(135deg, #818CF8 50%, #111322 50%)',
+        dark:  { bg: '#07080F', surface: '#111322', accent: '#818CF8', positive: '#22C55E', negative: '#EF4444' },
+        light: { bg: '#F3F4FA', surface: '#FFFFFF', accent: '#4F46E5', positive: '#16A34A', negative: '#DC2626' }
+      },
+      cyan: {
+        label: 'Oceano Ciano', sub: 'Fresco',
+        swatch: 'linear-gradient(135deg, #22D3EE 50%, #0D171C 50%)',
+        dark:  { bg: '#050B0E', surface: '#0D171C', accent: '#22D3EE', positive: '#22C55E', negative: '#EF4444' },
+        light: { bg: '#F0F7F9', surface: '#FFFFFF', accent: '#0891B2', positive: '#16A34A', negative: '#DC2626' }
+      },
+      terracotta: {
+        label: 'Terracota Quente', sub: 'Acolhedor',
+        swatch: 'linear-gradient(135deg, #FB923C 50%, #1A120E 50%)',
+        dark:  { bg: '#0D0806', surface: '#1A120E', accent: '#FB923C', positive: '#22C55E', negative: '#EF4444' },
+        light: { bg: '#FAF5F2', surface: '#FFFFFF', accent: '#C2410C', positive: '#16A34A', negative: '#DC2626' }
+      },
+      mono: {
+        label: 'Papel Minimal', sub: 'Mono',
+        swatch: 'linear-gradient(135deg, #E2E8F0 50%, #141417 50%)',
+        dark:  { bg: '#09090B', surface: '#141417', accent: '#E2E8F0', positive: '#22C55E', negative: '#EF4444' },
+        light: { bg: '#F4F4F5', surface: '#FFFFFF', accent: '#18181B', positive: '#16A34A', negative: '#DC2626' }
+      }
+    };
+    const CT_ROLE_META = {
+      accent:   { label: 'Acento / Destaque', short: 'Acento' },
+      bg:       { label: 'Fundo Principal', short: 'Fundo' },
+      surface:  { label: 'Superfície / Cards', short: 'Superfície' },
+      positive: { label: 'Positivo / Receita', short: 'Positivo' },
+      negative: { label: 'Negativo / Gasto', short: 'Negativo' }
+    };
+    const CT_ROLE_KEYS = ['accent', 'bg', 'surface', 'positive', 'negative'];
     const DEFAULT_FIXED_CATEGORIES = ['Contas Casa', 'Assinaturas', 'Moradia', 'Aluguel', 'Contas Fixas'];
+
+    function normalizeHexColor(val, fallback = '') {
+      const s = String(val || '').trim();
+      if (/^#[0-9a-fA-F]{6}$/.test(s)) return s.toUpperCase();
+      if (/^[0-9a-fA-F]{6}$/.test(s)) return '#' + s.toUpperCase();
+      if (/^#[0-9a-fA-F]{3}$/.test(s)) {
+        return ('#' + s[1] + s[1] + s[2] + s[2] + s[3] + s[3]).toUpperCase();
+      }
+      return fallback;
+    }
+
+    function getPresetColors(paletteId, themeMode) {
+      const p = PALETTE_PRESETS[paletteId] || PALETTE_PRESETS.rose;
+      const mode = themeMode === 'light' ? 'light' : 'dark';
+      return { ...p[mode] };
+    }
+
+    function ensureCustomTheme(rawCt, paletteId, themeMode) {
+      const base = getPresetColors(paletteId, themeMode);
+      const src = (rawCt && typeof rawCt === 'object') ? rawCt : {};
+      return {
+        enabled: Boolean(src.enabled),
+        accent: normalizeHexColor(src.accent, base.accent),
+        bg: normalizeHexColor(src.bg, base.bg),
+        surface: normalizeHexColor(src.surface, base.surface),
+        positive: normalizeHexColor(src.positive, base.positive),
+        negative: normalizeHexColor(src.negative, base.negative)
+      };
+    }
 
     function normalizeUiMode(rawMode) {
       if (rawMode === 'laptop') return 'laptop';
@@ -2056,9 +2538,11 @@
         ? { ...raw.categoryGoals }
         : {};
       const showCategoryGoalsInDash = raw.showCategoryGoalsInDash !== false;
+      const customTheme = ensureCustomTheme(raw.customTheme, palette, st.theme);
       st.uiPrefs = {
         density,
         palette,
+        customTheme,
         dashboardOrder: order,
         hiddenBlocks,
         isolateFixedCosts,
@@ -2125,6 +2609,14 @@
         uiPrefs: {
           density: 'comfortable',
           palette: 'rose',
+          customTheme: {
+            enabled: false,
+            accent: '#F472B6',
+            bg: '#0C090B',
+            surface: '#171216',
+            positive: '#22C55E',
+            negative: '#EF4444'
+          },
           dashboardOrder: [...DEFAULT_DASHBOARD_ORDER],
           hiddenBlocks: [],
           isolateFixedCosts: false,
@@ -3108,12 +3600,12 @@
     let obState = { step: 1, name: '', pix: '', payers: [], cats: [] };
     const OB_PAYER_SUGGESTIONS = ['Pai', 'Mãe', 'Mateus', 'Irmã', 'Namorado', 'Amiga / Apê'];
     const OB_EXTRA_CATS = ['Pets', 'Terapia', 'Presentes'];
-    const OB_PALETTE_OPTIONS = [
-      { id: 'rose', label: 'Rosé Suave', sub: 'Sugerido', grad: 'linear-gradient(135deg, #F472B6 50%, #171216 50%)' },
-      { id: 'emerald', label: 'Esmeralda', sub: 'Sugerido', grad: 'linear-gradient(135deg, #10B981 50%, #111816 50%)' },
-      { id: 'sage', label: 'Sálvia', sub: 'Orgânico', grad: 'linear-gradient(135deg, #84A98C 50%, #131815 50%)' },
-      { id: 'amber', label: 'Âmbar', sub: 'Clássico', grad: 'linear-gradient(135deg, #F5A623 50%, #13161B 50%)' }
-    ];
+    const OB_PALETTE_OPTIONS = VALID_PALETTES.map(id => ({
+      id,
+      label: PALETTE_PRESETS[id].label,
+      sub: PALETTE_PRESETS[id].sub,
+      grad: PALETTE_PRESETS[id].swatch
+    }));
 
     function openOnboarding() {
       ensureUiPrefs(state);
@@ -3207,7 +3699,9 @@
           btn.addEventListener('click', () => {
             obState.name = document.getElementById('obNameInput').value.trim();
             obState.pix = document.getElementById('obPixInput').value.trim();
+            ensureUiPrefs(state);
             state.uiPrefs.palette = btn.dataset.obPalette;
+            state.uiPrefs.customTheme.enabled = false;
             applyUiPrefs();
             saveState();
             renderOnboarding();
@@ -4239,27 +4733,253 @@
       handle.addEventListener('touchcancel', endDrag, { passive: true });
     }
 
-    function getAccentHex() {
+    function getCssVar(name, fallback = '') {
       try {
-        const val = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
+        const val = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
         if (val) return val;
       } catch (e) {}
-      return '#F472B6';
+      return fallback;
+    }
+
+    function getAccentHex() {
+      return getCssVar('--accent', '#F472B6');
+    }
+
+    function hexToRgb(hex) {
+      const h = normalizeHexColor(hex, '#F472B6').slice(1);
+      return {
+        r: parseInt(h.slice(0, 2), 16),
+        g: parseInt(h.slice(2, 4), 16),
+        b: parseInt(h.slice(4, 6), 16)
+      };
+    }
+
+    function rgbToHex(r, g, b) {
+      const clamp = v => Math.max(0, Math.min(255, Math.round(v)));
+      return '#' + [clamp(r), clamp(g), clamp(b)]
+        .map(v => v.toString(16).padStart(2, '0'))
+        .join('')
+        .toUpperCase();
+    }
+
+    function rgbToHsl(r, g, b) {
+      const rn = r / 255, gn = g / 255, bn = b / 255;
+      const max = Math.max(rn, gn, bn);
+      const min = Math.min(rn, gn, bn);
+      let h = 0, s = 0;
+      const l = (max + min) / 2;
+      if (max !== min) {
+        const d = max - min;
+        s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+        if (max === rn) h = (gn - bn) / d + (gn < bn ? 6 : 0);
+        else if (max === gn) h = (bn - rn) / d + 2;
+        else h = (rn - gn) / d + 4;
+        h /= 6;
+      }
+      return { h: h * 360, s: s * 100, l: l * 100 };
+    }
+
+    function hslToRgb(h, s, l) {
+      const hn = (((h % 360) + 360) % 360) / 360;
+      const sn = Math.max(0, Math.min(100, s)) / 100;
+      const ln = Math.max(0, Math.min(100, l)) / 100;
+      if (sn === 0) {
+        const v = Math.round(ln * 255);
+        return { r: v, g: v, b: v };
+      }
+      const q = ln < 0.5 ? ln * (1 + sn) : ln + sn - ln * sn;
+      const p = 2 * ln - q;
+      const hue2rgb = (t) => {
+        let tt = t;
+        if (tt < 0) tt += 1;
+        if (tt > 1) tt -= 1;
+        if (tt < 1 / 6) return p + (q - p) * 6 * tt;
+        if (tt < 1 / 2) return q;
+        if (tt < 2 / 3) return p + (q - p) * (2 / 3 - tt) * 6;
+        return p;
+      };
+      return {
+        r: Math.round(hue2rgb(hn + 1 / 3) * 255),
+        g: Math.round(hue2rgb(hn) * 255),
+        b: Math.round(hue2rgb(hn - 1 / 3) * 255)
+      };
+    }
+
+    function hslToHex(h, s, l) {
+      const { r, g, b } = hslToRgb(h, s, l);
+      return rgbToHex(r, g, b);
+    }
+
+    function hexToHsl(hex) {
+      const { r, g, b } = hexToRgb(hex);
+      return rgbToHsl(r, g, b);
     }
 
     function hexToRgba(hex, alpha) {
-      const h = String(hex || '#F472B6').replace('#', '').trim();
-      if (h.length !== 6) return `rgba(244, 114, 182, ${alpha})`;
-      const r = parseInt(h.slice(0, 2), 16);
-      const g = parseInt(h.slice(2, 4), 16);
-      const b = parseInt(h.slice(4, 6), 16);
+      const { r, g, b } = hexToRgb(hex);
       return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+    }
+
+    function relativeLuminance(hex) {
+      const { r, g, b } = hexToRgb(hex);
+      const lin = (c) => {
+        const s = c / 255;
+        return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+      };
+      return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+    }
+
+    function contrastRatio(hexA, hexB) {
+      const l1 = relativeLuminance(hexA);
+      const l2 = relativeLuminance(hexB);
+      const lighter = Math.max(l1, l2);
+      const darker = Math.min(l1, l2);
+      return (lighter + 0.05) / (darker + 0.05);
+    }
+
+    function mixHex(hexA, hexB, weightB) {
+      const a = hexToRgb(hexA);
+      const b = hexToRgb(hexB);
+      const w = Math.max(0, Math.min(1, weightB));
+      return rgbToHex(
+        a.r + (b.r - a.r) * w,
+        a.g + (b.g - a.g) * w,
+        a.b + (b.b - a.b) * w
+      );
+    }
+
+    function pickReadableInk(bgHex, darkInk = '#090A0D', lightInk = '#FFFFFF') {
+      return contrastRatio(bgHex, darkInk) >= contrastRatio(bgHex, lightInk) ? darkInk : lightInk;
+    }
+
+    function ensureContrastColor(fgHex, bgHex, minRatio = 4.5) {
+      const normFg = normalizeHexColor(fgHex, '#F8FAFC');
+      if (contrastRatio(normFg, bgHex) >= minRatio) return normFg;
+      const bgIsDark = relativeLuminance(bgHex) < 0.35;
+      const hsl = hexToHsl(normFg);
+      let candidate = normFg;
+      for (let step = 1; step <= 20; step++) {
+        const nextL = bgIsDark
+          ? Math.min(96, hsl.l + step * 3.5)
+          : Math.max(8, hsl.l - step * 3.5);
+        candidate = hslToHex(hsl.h, Math.min(hsl.s, 92), nextL);
+        if (contrastRatio(candidate, bgHex) >= minRatio) return candidate;
+      }
+      return bgIsDark ? '#F8FAFC' : '#0F172A';
+    }
+
+    const CUSTOM_CSS_VAR_KEYS = [
+      '--bg', '--surface', '--surface-2', '--bg-input', '--bg-header', '--bg-dot',
+      '--border', '--border-strong', '--text', '--text-secondary', '--text-muted',
+      '--accent', '--accent-ink', '--accent-text', '--accent-soft', '--accent-border',
+      '--positive', '--positive-soft', '--positive-text', '--positive-ink',
+      '--negative', '--negative-soft', '--negative-text', '--negative-ink',
+      '--card-shadow', 'color-scheme'
+    ];
+
+    function isEffectiveLight() {
+      const ct = state.uiPrefs && state.uiPrefs.customTheme;
+      if (ct && ct.enabled) {
+        return relativeLuminance(normalizeHexColor(ct.surface, '#13161B')) >= 0.35;
+      }
+      return state.theme === 'light';
+    }
+
+    function updateMetaThemeColor() {
+      try {
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (!meta) return;
+        const ct = state.uiPrefs && state.uiPrefs.customTheme;
+        const bg = (ct && ct.enabled)
+          ? normalizeHexColor(ct.bg, '#08090B')
+          : getPresetColors(state.uiPrefs && state.uiPrefs.palette, state.theme).bg;
+        meta.setAttribute('content', bg);
+      } catch (e) {}
+    }
+
+    function clearCustomThemeVars() {
+      const root = document.documentElement;
+      root.removeAttribute('data-custom-theme');
+      root.removeAttribute('data-effective-tone');
+      for (const k of CUSTOM_CSS_VAR_KEYS) {
+        root.style.removeProperty(k);
+      }
+    }
+
+    function applyCustomThemeVars(ct) {
+      const root = document.documentElement;
+      const base = getPresetColors(state.uiPrefs.palette, state.theme);
+      const bg = normalizeHexColor(ct.bg, base.bg);
+      const surface = normalizeHexColor(ct.surface, base.surface);
+      const accent = normalizeHexColor(ct.accent, base.accent);
+      const positive = normalizeHexColor(ct.positive, base.positive);
+      const negative = normalizeHexColor(ct.negative, base.negative);
+
+      const bgIsDark = relativeLuminance(bg) < 0.35;
+      const surfIsDark = relativeLuminance(surface) < 0.35;
+
+      const surface2 = surfIsDark ? mixHex(surface, '#FFFFFF', 0.065) : mixHex(surface, '#0F172A', 0.055);
+      const bgInput = bgIsDark ? mixHex(bg, '#FFFFFF', 0.03) : mixHex(bg, '#FFFFFF', 0.45);
+      const bgDot = bgIsDark ? mixHex(bg, '#FFFFFF', 0.11) : mixHex(bg, '#0F172A', 0.14);
+      const border = surfIsDark ? mixHex(surface, '#FFFFFF', 0.13) : mixHex(surface, '#0F172A', 0.13);
+      const borderStrong = surfIsDark ? mixHex(surface, '#FFFFFF', 0.22) : mixHex(surface, '#0F172A', 0.24);
+
+      const text = ensureContrastColor(surfIsDark ? '#F8FAFC' : '#0F172A', surface, 7.0);
+      const textSecondary = ensureContrastColor(surfIsDark ? '#CBD5E1' : '#334155', surface, 5.0);
+      const textMuted = ensureContrastColor(surfIsDark ? '#94A3B8' : '#64748B', surface, 4.5);
+
+      const accentInk = pickReadableInk(accent, '#090A0D', '#FFFFFF');
+      const accentText = ensureContrastColor(accent, surface, 4.5);
+      const posInk = pickReadableInk(positive, '#052E16', '#FFFFFF');
+      const posText = ensureContrastColor(positive, surface, 4.5);
+      const negInk = pickReadableInk(negative, '#1F0606', '#FFFFFF');
+      const negText = ensureContrastColor(negative, surface, 4.5);
+
+      const vars = {
+        '--bg': bg,
+        '--surface': surface,
+        '--surface-2': surface2,
+        '--bg-input': bgInput,
+        '--bg-header': hexToRgba(bg, 0.94),
+        '--bg-dot': bgDot,
+        '--border': border,
+        '--border-strong': borderStrong,
+        '--text': text,
+        '--text-secondary': textSecondary,
+        '--text-muted': textMuted,
+        '--accent': accent,
+        '--accent-ink': accentInk,
+        '--accent-text': accentText,
+        '--accent-soft': hexToRgba(accent, surfIsDark ? 0.16 : 0.13),
+        '--accent-border': hexToRgba(accent, surfIsDark ? 0.44 : 0.38),
+        '--positive': positive,
+        '--positive-soft': hexToRgba(positive, surfIsDark ? 0.16 : 0.12),
+        '--positive-text': posText,
+        '--positive-ink': posInk,
+        '--negative': negative,
+        '--negative-soft': hexToRgba(negative, surfIsDark ? 0.16 : 0.12),
+        '--negative-text': negText,
+        '--negative-ink': negInk,
+        '--card-shadow': surfIsDark ? '0 4px 18px rgba(0, 0, 0, 0.35)' : '0 2px 10px rgba(15, 23, 42, 0.06)',
+        'color-scheme': surfIsDark ? 'dark' : 'light'
+      };
+      for (const [k, v] of Object.entries(vars)) {
+        root.style.setProperty(k, v);
+      }
+      root.setAttribute('data-custom-theme', '1');
+      root.setAttribute('data-effective-tone', surfIsDark ? 'dark' : 'light');
     }
 
     function applyUiPrefs() {
       ensureUiPrefs(state);
-      const { density, palette, dashboardOrder, hiddenBlocks } = state.uiPrefs;
+      const { density, palette, customTheme, dashboardOrder, hiddenBlocks } = state.uiPrefs;
       document.documentElement.setAttribute('data-palette', palette);
+      if (customTheme && customTheme.enabled) {
+        applyCustomThemeVars(customTheme);
+      } else {
+        clearCustomThemeVars();
+      }
+      updateMetaThemeColor();
       document.body.classList.toggle('density-compact', density === 'compact');
 
       const container = document.getElementById('dashboardBlocksContainer');
@@ -4272,6 +4992,272 @@
             el.classList.toggle('hidden', hiddenSet.has(key));
           }
         }
+      }
+    }
+
+    // ==================== COLOR WHEEL STUDIO (ANTIGRAVITY) ====================
+    let ctActiveRole = 'accent';
+    let ctActiveHsl = { h: 330, s: 85, l: 70 };
+    let ctWheelDrawnL = -1;
+    let ctRafPending = false;
+    let ctSaveTimer = null;
+
+    function getCtActiveColors() {
+      ensureUiPrefs(state);
+      const ct = state.uiPrefs.customTheme;
+      return (ct && ct.enabled)
+        ? ct
+        : getPresetColors(state.uiPrefs.palette, state.theme);
+    }
+
+    function refreshChartsForTheme() {
+      const accentHex = getAccentHex();
+      const effLight = isEffectiveLight();
+      const softBg = hexToRgba(accentHex, effLight ? 0.14 : 0.16);
+      const tickMuted = getCssVar('--text-muted', effLight ? '#475569' : '#8B95A5');
+      const legendColor = getCssVar('--text-secondary', effLight ? '#334155' : '#CBD5E1');
+      const gridColor = effLight ? 'rgba(15, 23, 42, 0.08)' : 'rgba(148, 163, 184, 0.1)';
+      const neutralBar = effLight ? '#94A3B8' : '#334155';
+
+      const applyGridLegend = (ch) => {
+        if (!ch || !ch.options) return;
+        if (ch.options.plugins && ch.options.plugins.legend && ch.options.plugins.legend.labels) {
+          ch.options.plugins.legend.labels.color = legendColor;
+        }
+        if (ch.options.scales) {
+          for (const axis of Object.values(ch.options.scales)) {
+            if (axis.grid && axis.grid.color) axis.grid.color = gridColor;
+            if (axis.ticks) axis.ticks.color = tickMuted;
+          }
+        }
+        ch.update('none');
+      };
+
+      if (chartPaceInstance && chartPaceInstance.data && chartPaceInstance.data.datasets[0]) {
+        chartPaceInstance.data.datasets[0].borderColor = accentHex;
+        chartPaceInstance.data.datasets[0].backgroundColor = softBg;
+        applyGridLegend(chartPaceInstance);
+      }
+      if (chartCatInstance && chartCatInstance.data && chartCatInstance.data.datasets[0]) {
+        chartCatInstance.data.datasets[0].backgroundColor = effLight
+          ? [accentHex, hexToRgba(accentHex, 0.72), '#475569', '#64748B', '#7C8EA3', '#94A3B8', '#B0BFCF', '#CBD5E1']
+          : [accentHex, hexToRgba(accentHex, 0.72), '#8B95A5', '#6E7A8E', '#576275', '#465063', '#384152', '#2C3444'];
+        if (chartCatInstance.options && chartCatInstance.options.scales && chartCatInstance.options.scales.y && chartCatInstance.options.scales.y.ticks) {
+          chartCatInstance.options.scales.y.ticks.color = getCssVar('--text', effLight ? '#0F172A' : '#E2E8F0');
+        }
+        applyGridLegend(chartCatInstance);
+      }
+      if (chartEvoInstance && chartEvoInstance.data && chartEvoInstance.data.datasets[0]) {
+        chartEvoInstance.data.datasets[0].borderColor = accentHex;
+        chartEvoInstance.data.datasets[0].backgroundColor = softBg;
+        chartEvoInstance.data.datasets[0].pointBackgroundColor = accentHex;
+        applyGridLegend(chartEvoInstance);
+      }
+      if (chartEvoCatInstance && chartEvoCatInstance.data && chartEvoCatInstance.data.datasets[0]) {
+        const ds = chartEvoCatInstance.data.datasets[0];
+        if (Array.isArray(ds.backgroundColor)) {
+          const prev = ds.backgroundColor;
+          const activeIdx = prev.length > 0 ? prev.length - 1 : -1;
+          ds.backgroundColor = prev.map((_, i) => i === activeIdx ? accentHex : neutralBar);
+        }
+        applyGridLegend(chartEvoCatInstance);
+      }
+      if (chartEvoFlexInstance && chartEvoFlexInstance.data && chartEvoFlexInstance.data.datasets[0]) {
+        chartEvoFlexInstance.data.datasets[0].backgroundColor = accentHex;
+        if (chartEvoFlexInstance.data.datasets[1]) {
+          chartEvoFlexInstance.data.datasets[1].backgroundColor = effLight ? '#94A3B8' : '#475569';
+        }
+        applyGridLegend(chartEvoFlexInstance);
+      }
+    }
+
+    function drawColorWheel(lightness = 55) {
+      const canvas = document.getElementById('colorWheelCanvas');
+      if (!canvas) return;
+      const lRounded = Math.round(Math.max(4, Math.min(96, lightness)));
+      if (ctWheelDrawnL === lRounded && canvas.dataset.drawn === '1') return;
+      ctWheelDrawnL = lRounded;
+      const size = 204;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const pxSize = Math.round(size * dpr);
+      if (canvas.width !== pxSize || canvas.height !== pxSize) {
+        canvas.width = pxSize;
+        canvas.height = pxSize;
+      }
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      const cx = pxSize / 2;
+      const cy = pxSize / 2;
+      const radius = cx - 1;
+      const img = ctx.createImageData(pxSize, pxSize);
+      const data = img.data;
+      const lNorm = lRounded;
+
+      for (let y = 0; y < pxSize; y++) {
+        const dy = y - cy;
+        for (let x = 0; x < pxSize; x++) {
+          const dx = x - cx;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist > radius + 1) continue;
+          const angle = Math.atan2(dy, dx);
+          const hue = ((angle * 180) / Math.PI + 360) % 360;
+          const sat = Math.min(100, (dist / radius) * 100);
+          const rgb = hslToRgb(hue, sat, lNorm);
+          const idx = (y * pxSize + x) * 4;
+          data[idx] = rgb.r;
+          data[idx + 1] = rgb.g;
+          data[idx + 2] = rgb.b;
+          data[idx + 3] = dist > radius ? Math.round(Math.max(0, 1 - (dist - radius)) * 255) : 255;
+        }
+      }
+      ctx.putImageData(img, 0, 0);
+      canvas.dataset.drawn = '1';
+    }
+
+    function positionWheelReticle(h, s, l) {
+      const ret = document.getElementById('colorWheelReticle');
+      if (!ret) return;
+      const rPct = (Math.max(0, Math.min(100, s)) / 100) * 48;
+      const rad = (h * Math.PI) / 180;
+      const leftPct = 50 + Math.cos(rad) * rPct;
+      const topPct = 50 + Math.sin(rad) * rPct;
+      ret.style.left = `${leftPct.toFixed(2)}%`;
+      ret.style.top = `${topPct.toFixed(2)}%`;
+      ret.style.backgroundColor = hslToHex(h, s, l);
+    }
+
+    function syncCustomThemeUI(opts = {}) {
+      ensureUiPrefs(state);
+      const ct = state.uiPrefs.customTheme;
+      const colors = getCtActiveColors();
+
+      const badge = document.getElementById('ctStudioStatusBadge');
+      if (badge) {
+        if (ct.enabled) {
+          badge.textContent = 'Custom';
+          badge.className = 'font-mono-num text-[9px] font-bold px-1.5 py-0.5 rounded accent-pill border';
+        } else {
+          badge.textContent = 'Preset';
+          badge.className = 'font-mono-num text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 border border-borderSubtle';
+        }
+      }
+
+      const chk = document.getElementById('chkCustomThemeEnabled');
+      if (chk) chk.checked = Boolean(ct.enabled);
+
+      // Update palette preset buttons highlight
+      const curPal = state.uiPrefs.palette;
+      document.querySelectorAll('[data-palette-pick]').forEach(btn => {
+        const isBase = btn.dataset.palettePick === curPal;
+        if (isBase && !ct.enabled) {
+          btn.className = 'palette-card text-left p-2.5 rounded-xl bg-slate-900 border-2 border-[var(--accent)] shadow-sm transition flex items-center gap-2.5';
+        } else if (isBase && ct.enabled) {
+          btn.className = 'palette-card text-left p-2.5 rounded-xl bg-slate-900/90 border border-dashed border-[var(--accent-border)] transition flex items-center gap-2.5';
+        } else {
+          btn.className = 'palette-card text-left p-2.5 rounded-xl bg-slate-900/70 hover:bg-slate-800/80 border border-borderSubtle transition flex items-center gap-2.5';
+        }
+      });
+
+      // Role swatches & hex labels
+      for (const role of CT_ROLE_KEYS) {
+        const hex = normalizeHexColor(colors[role], getPresetColors(curPal, state.theme)[role]);
+        const sw = document.getElementById(`ctSwatch-${role}`);
+        const lbl = document.getElementById(`ctHexLbl-${role}`);
+        if (sw) sw.style.backgroundColor = hex;
+        if (lbl) lbl.textContent = hex;
+      }
+
+      document.querySelectorAll('[data-ct-role]').forEach(btn => {
+        btn.classList.toggle('ct-role-active', btn.dataset.ctRole === ctActiveRole);
+      });
+
+      const activeHex = normalizeHexColor(colors[ctActiveRole], getPresetColors(curPal, state.theme)[ctActiveRole]);
+      if (!opts.keepHsl) {
+        ctActiveHsl = hexToHsl(activeHex);
+      }
+
+      const roleNameEl = document.getElementById('ctActiveRoleName');
+      if (roleNameEl) roleNameEl.textContent = (CT_ROLE_META[ctActiveRole] && CT_ROLE_META[ctActiveRole].label) || ctActiveRole;
+
+      const slider = document.getElementById('colorWheelLightness');
+      const lVal = Math.round(Math.max(4, Math.min(96, ctActiveHsl.l)));
+      if (slider) {
+        if (!opts.fromSlider) slider.value = String(lVal);
+        const midColor = hslToHex(ctActiveHsl.h, Math.max(20, ctActiveHsl.s), 50);
+        slider.style.background = `linear-gradient(to right, #08090B 0%, ${midColor} 50%, #F8FAFC 100%)`;
+      }
+      const lLbl = document.getElementById('ctLightnessLabel');
+      if (lLbl) lLbl.textContent = `${lVal}%`;
+
+      const nativeInput = document.getElementById('ctColorNative');
+      if (nativeInput && document.activeElement !== nativeInput) {
+        nativeInput.value = activeHex;
+      }
+      const hexInput = document.getElementById('ctHexInput');
+      if (hexInput && document.activeElement !== hexInput) {
+        hexInput.value = activeHex;
+      }
+
+      // Live WCAG Contrast Readout
+      const effText = getCssVar('--text', '#F8FAFC');
+      const effSurface = normalizeHexColor(colors.surface, '#13161B');
+      const textRatio = contrastRatio(effText, effSurface);
+      const contrastBadge = document.getElementById('ctContrastBadge');
+      if (contrastBadge) {
+        const tier = textRatio >= 7 ? 'AAA' : (textRatio >= 4.5 ? 'AA' : 'AUTO');
+        contrastBadge.textContent = `${tier} ${textRatio.toFixed(1)}:1`;
+      }
+      const rolePill = document.getElementById('ctRoleContrastPill');
+      if (rolePill) {
+        let rr = textRatio;
+        if (ctActiveRole === 'accent' || ctActiveRole === 'positive' || ctActiveRole === 'negative') {
+          rr = contrastRatio(ensureContrastColor(activeHex, effSurface, 4.5), effSurface);
+        } else if (ctActiveRole === 'bg') {
+          rr = contrastRatio(effSurface, activeHex);
+        }
+        rolePill.textContent = `${rr.toFixed(1)}:1`;
+      }
+
+      // Only draw canvas if studio is visible
+      const body = document.getElementById('customThemeStudioBody');
+      if (body && !body.classList.contains('hidden')) {
+        drawColorWheel(lVal);
+        positionWheelReticle(ctActiveHsl.h, ctActiveHsl.s, lVal);
+      }
+    }
+
+    function commitCustomRoleColor(hex, opts = {}) {
+      const clean = normalizeHexColor(hex, '');
+      if (!clean) return;
+      ensureUiPrefs(state);
+      const ct = state.uiPrefs.customTheme;
+      // Seed customTheme from current preset before enabling for the first time
+      if (!ct.enabled) {
+        const base = getPresetColors(state.uiPrefs.palette, state.theme);
+        for (const role of CT_ROLE_KEYS) {
+          ct[role] = normalizeHexColor(ct[role], base[role]);
+        }
+        ct.enabled = true;
+      }
+      ct[ctActiveRole] = clean;
+      if (!opts.keepHsl) ctActiveHsl = hexToHsl(clean);
+
+      if (!ctRafPending) {
+        ctRafPending = true;
+        requestAnimationFrame(() => {
+          ctRafPending = false;
+          applyUiPrefs();
+          syncCustomThemeUI({ keepHsl: true, fromSlider: Boolean(opts.fromSlider) });
+          refreshChartsForTheme();
+        });
+      }
+
+      if (opts.immediateSave) {
+        clearTimeout(ctSaveTimer);
+        saveState();
+      } else {
+        clearTimeout(ctSaveTimer);
+        ctSaveTimer = setTimeout(() => saveState(), 180);
       }
     }
 
@@ -4960,6 +5946,7 @@
         }
       }
 
+      const effLight = isEffectiveLight();
       const accentHex = getAccentHex();
       const ctx = canvas.getContext('2d');
       if (chartPaceInstance) chartPaceInstance.destroy();
@@ -4972,7 +5959,7 @@
               label: isolateFixed ? 'Real (Variáveis)' : 'Real Acumulado',
               data: realSeries,
               borderColor: accentHex,
-              backgroundColor: hexToRgba(accentHex, state.theme === 'light' ? 0.14 : 0.16),
+              backgroundColor: hexToRgba(accentHex, effLight ? 0.14 : 0.16),
               fill: true,
               tension: 0.25,
               borderWidth: 2.2,
@@ -4983,7 +5970,7 @@
             {
               label: 'Ritmo Ideal (Méd. 3m)',
               data: idealSeries,
-              borderColor: state.theme === 'light' ? '#64748B' : '#8B95A5',
+              borderColor: getCssVar('--text-muted', effLight ? '#64748B' : '#8B95A5'),
               borderDash: [5, 4],
               borderWidth: 1.5,
               fill: false,
@@ -5000,7 +5987,7 @@
           plugins: {
             legend: {
               labels: {
-                color: state.theme === 'light' ? '#334155' : '#CBD5E1',
+                color: getCssVar('--text-secondary', effLight ? '#334155' : '#CBD5E1'),
                 boxWidth: 12,
                 font: { size: 10 }
               }
@@ -5303,6 +6290,7 @@
     }
 
     function renderCharts(catRows) {
+      const effLight = isEffectiveLight();
       const accentHex = getAccentHex();
       const topCats = catRows.filter(r => r.val > 0).slice(0, 8);
       const ctx1 = document.getElementById('chartCategorias').getContext('2d');
@@ -5314,7 +6302,7 @@
           datasets: [{
             label: 'Gastos (R$)',
             data: topCats.map(r => Number(r.val.toFixed(2))),
-            backgroundColor: state.theme === 'light'
+            backgroundColor: effLight
               ? [accentHex, hexToRgba(accentHex, 0.72), '#475569', '#64748B', '#7C8EA3', '#94A3B8', '#B0BFCF', '#CBD5E1']
               : [accentHex, hexToRgba(accentHex, 0.72), '#8B95A5', '#6E7A8E', '#576275', '#465063', '#384152', '#2C3444'],
             borderRadius: 6,
@@ -5374,7 +6362,7 @@
               label: 'Gastos',
               data: evo.gastos,
               borderColor: accentHex,
-              backgroundColor: hexToRgba(accentHex, state.theme === 'light' ? 0.12 : 0.14),
+              backgroundColor: hexToRgba(accentHex, effLight ? 0.12 : 0.14),
               pointBackgroundColor: accentHex,
               fill: true,
               tension: 0.3,
@@ -5384,9 +6372,9 @@
             {
               label: 'Receitas',
               data: evo.receitas,
-              borderColor: state.theme === 'light' ? '#475569' : '#94A3B8',
-              backgroundColor: state.theme === 'light' ? 'rgba(71, 85, 105, 0.08)' : 'rgba(148, 163, 184, 0.09)',
-              pointBackgroundColor: state.theme === 'light' ? '#475569' : '#94A3B8',
+              borderColor: effLight ? '#475569' : '#94A3B8',
+              backgroundColor: effLight ? 'rgba(71, 85, 105, 0.08)' : 'rgba(148, 163, 184, 0.09)',
+              pointBackgroundColor: effLight ? '#475569' : '#94A3B8',
               fill: true,
               tension: 0.3,
               pointRadius: 3,
@@ -7249,13 +8237,7 @@
 
       // Aparência, Paletas, Densidade & Blocos
       ensureUiPrefs(state);
-      const curPal = state.uiPrefs.palette;
-      document.querySelectorAll('[data-palette-pick]').forEach(btn => {
-        const active = btn.dataset.palettePick === curPal;
-        btn.className = active
-          ? 'palette-card text-left p-2.5 rounded-xl bg-slate-900 border-2 border-[var(--accent)] shadow-sm transition flex items-center gap-2.5'
-          : 'palette-card text-left p-2.5 rounded-xl bg-slate-900/70 hover:bg-slate-800/80 border border-borderSubtle transition flex items-center gap-2.5';
-      });
+      syncCustomThemeUI();
       const curDens = state.uiPrefs.density;
       document.querySelectorAll('[data-density-pick]').forEach(btn => {
         const active = btn.dataset.densityPick === curDens;
@@ -7658,7 +8640,7 @@
       const avgSeries = series.reduce((a, b) => a + b, 0) / (series.length || 1);
       document.getElementById('evoChartSub').textContent = `Média dos últimos ${win} meses: ${fmtBRL(avgSeries)} (linha tracejada)`;
 
-      const isLight = state.theme === 'light';
+      const isLight = isEffectiveLight();
       const accentHex = getAccentHex();
       const ctx = document.getElementById('chartEvoCat').getContext('2d');
       if (chartEvoCatInstance) chartEvoCatInstance.destroy();
@@ -7852,6 +8834,7 @@
         fixedSeries.push(Number(fx.toFixed(2)));
         varSeries.push(Number(vr.toFixed(2)));
       }
+      const effLight = isEffectiveLight();
       const accentHex = getAccentHex();
       const ctx = canvas.getContext('2d');
       if (chartEvoFlexInstance) chartEvoFlexInstance.destroy();
@@ -7861,19 +8844,19 @@
           labels: months6.map(m => fmtMonthLabel(m).toUpperCase()),
           datasets: [
             { label: 'Fixos', data: fixedSeries, backgroundColor: accentHex, borderRadius: 4 },
-            { label: 'Variáveis', data: varSeries, backgroundColor: state.theme === 'light' ? '#94A3B8' : '#475569', borderRadius: 4 }
+            { label: 'Variáveis', data: varSeries, backgroundColor: effLight ? '#94A3B8' : '#475569', borderRadius: 4 }
           ]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
           plugins: {
-            legend: { labels: { color: state.theme === 'light' ? '#334155' : '#CBD5E1', boxWidth: 10, font: { size: 11 } } },
+            legend: { labels: { color: getCssVar('--text-secondary', effLight ? '#334155' : '#CBD5E1'), boxWidth: 10, font: { size: 11 } } },
             tooltip: { callbacks: { label: ctx => ` ${ctx.dataset.label}: ${fmtBRL(ctx.raw)}` } }
           },
           scales: {
-            x: { stacked: true, grid: { display: false }, ticks: { color: state.theme === 'light' ? '#475569' : '#8B95A5', font: { size: 10, family: 'JetBrains Mono' } } },
-            y: { stacked: true, grid: { color: state.theme === 'light' ? 'rgba(15,23,42,0.07)' : 'rgba(148,163,184,0.08)' }, ticks: { color: state.theme === 'light' ? '#475569' : '#8B95A5', font: { size: 10, family: 'JetBrains Mono' }, callback: v => fmtCompactBRL(v) } }
+            x: { stacked: true, grid: { display: false }, ticks: { color: getCssVar('--text-muted', effLight ? '#475569' : '#8B95A5'), font: { size: 10, family: 'JetBrains Mono' } } },
+            y: { stacked: true, grid: { color: effLight ? 'rgba(15,23,42,0.07)' : 'rgba(148,163,184,0.08)' }, ticks: { color: getCssVar('--text-muted', effLight ? '#475569' : '#8B95A5'), font: { size: 10, family: 'JetBrains Mono' }, callback: v => fmtCompactBRL(v) } }
           }
         }
       });
@@ -8255,17 +9238,173 @@
         saveState();
       });
 
-      // Aparência, Paletas, Densidade, Layout, Shortcuts & Print
+      // Aparência, Paletas, Estúdio de Tema & Roda de Cores, Densidade, Layout, Shortcuts & Print
       document.querySelectorAll('[data-palette-pick]').forEach(btn => {
         btn.addEventListener('click', () => {
           ensureUiPrefs(state);
-          state.uiPrefs.palette = btn.dataset.palettePick;
+          const palId = btn.dataset.palettePick;
+          if (!VALID_PALETTES.includes(palId)) return;
+          state.uiPrefs.palette = palId;
+          state.uiPrefs.customTheme.enabled = false;
           applyUiPrefs();
           saveState();
+          syncCustomThemeUI();
           renderAll();
-          showToast('Paleta atualizada!');
+          showToast(`Paleta ${PALETTE_PRESETS[palId].label} aplicada!`);
         });
       });
+
+      const btnToggleStudio = document.getElementById('btnToggleCustomThemeStudio');
+      const studioBody = document.getElementById('customThemeStudioBody');
+      const studioChev = document.getElementById('customThemeStudioChevron');
+      if (btnToggleStudio && studioBody) {
+        btnToggleStudio.addEventListener('click', () => {
+          const willOpen = studioBody.classList.contains('hidden');
+          studioBody.classList.toggle('hidden', !willOpen);
+          btnToggleStudio.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+          if (studioChev) studioChev.classList.toggle('open', willOpen);
+          if (willOpen) {
+            ctWheelDrawnL = -1;
+            syncCustomThemeUI();
+          }
+        });
+      }
+
+      const chkCtEnabled = document.getElementById('chkCustomThemeEnabled');
+      if (chkCtEnabled) {
+        chkCtEnabled.addEventListener('change', (e) => {
+          ensureUiPrefs(state);
+          const ct = state.uiPrefs.customTheme;
+          if (e.target.checked) {
+            const base = getPresetColors(state.uiPrefs.palette, state.theme);
+            for (const role of CT_ROLE_KEYS) {
+              ct[role] = normalizeHexColor(ct[role], base[role]);
+            }
+            ct.enabled = true;
+          } else {
+            ct.enabled = false;
+          }
+          applyUiPrefs();
+          saveState();
+          syncCustomThemeUI();
+          refreshChartsForTheme();
+          showToast(ct.enabled ? 'Cores personalizadas ativadas!' : 'Voltou ao preset selecionado.');
+        });
+      }
+
+      const btnResetCt = document.getElementById('btnResetCustomTheme');
+      if (btnResetCt) {
+        btnResetCt.addEventListener('click', () => {
+          ensureUiPrefs(state);
+          const base = getPresetColors(state.uiPrefs.palette, state.theme);
+          state.uiPrefs.customTheme = {
+            enabled: false,
+            accent: base.accent,
+            bg: base.bg,
+            surface: base.surface,
+            positive: base.positive,
+            negative: base.negative
+          };
+          ctWheelDrawnL = -1;
+          applyUiPrefs();
+          saveState();
+          syncCustomThemeUI();
+          renderAll();
+          showToast(`Cores resetadas para ${PALETTE_PRESETS[state.uiPrefs.palette].label}!`);
+        });
+      }
+
+      document.querySelectorAll('[data-ct-role]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const role = btn.dataset.ctRole;
+          if (!CT_ROLE_KEYS.includes(role)) return;
+          ctActiveRole = role;
+          ctWheelDrawnL = -1;
+          syncCustomThemeUI();
+        });
+      });
+
+      const wheelCanvas = document.getElementById('colorWheelCanvas');
+      if (wheelCanvas) {
+        let dragging = false;
+        const pickFromPointer = (ev, saveNow) => {
+          const rect = wheelCanvas.getBoundingClientRect();
+          if (!rect.width || !rect.height) return;
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          const dx = ev.clientX - cx;
+          const dy = ev.clientY - cy;
+          const radius = rect.width / 2;
+          const dist = Math.min(radius, Math.sqrt(dx * dx + dy * dy));
+          const hue = ((Math.atan2(dy, dx) * 180) / Math.PI + 360) % 360;
+          const sat = Math.max(0, Math.min(100, (dist / radius) * 100));
+          const l = ctActiveHsl.l;
+          ctActiveHsl = { h: hue, s: sat, l };
+          const hex = hslToHex(hue, sat, l);
+          commitCustomRoleColor(hex, { keepHsl: true, immediateSave: saveNow });
+        };
+        wheelCanvas.addEventListener('pointerdown', (ev) => {
+          ev.preventDefault();
+          dragging = true;
+          try { wheelCanvas.setPointerCapture(ev.pointerId); } catch (e) {}
+          pickFromPointer(ev, false);
+        });
+        wheelCanvas.addEventListener('pointermove', (ev) => {
+          if (!dragging) return;
+          ev.preventDefault();
+          pickFromPointer(ev, false);
+        });
+        const stopDrag = (ev) => {
+          if (!dragging) return;
+          dragging = false;
+          try { wheelCanvas.releasePointerCapture(ev.pointerId); } catch (e) {}
+          pickFromPointer(ev, true);
+        };
+        wheelCanvas.addEventListener('pointerup', stopDrag);
+        wheelCanvas.addEventListener('pointercancel', stopDrag);
+      }
+
+      const lSlider = document.getElementById('colorWheelLightness');
+      if (lSlider) {
+        lSlider.addEventListener('input', (ev) => {
+          const l = Math.max(4, Math.min(96, Number(ev.target.value) || 50));
+          ctActiveHsl = { h: ctActiveHsl.h, s: ctActiveHsl.s, l };
+          commitCustomRoleColor(hslToHex(ctActiveHsl.h, ctActiveHsl.s, l), { keepHsl: true, fromSlider: true, immediateSave: false });
+        });
+        lSlider.addEventListener('change', () => saveState());
+      }
+
+      const nativeColor = document.getElementById('ctColorNative');
+      if (nativeColor) {
+        nativeColor.addEventListener('input', (ev) => {
+          commitCustomRoleColor(ev.target.value, { immediateSave: false });
+        });
+        nativeColor.addEventListener('change', (ev) => {
+          commitCustomRoleColor(ev.target.value, { immediateSave: true });
+        });
+      }
+
+      const hexInput = document.getElementById('ctHexInput');
+      if (hexInput) {
+        hexInput.addEventListener('input', (ev) => {
+          const raw = ev.target.value.trim();
+          const normalized = normalizeHexColor(raw, '');
+          if (/^#[0-9a-fA-F]{6}$/.test(raw) || /^[0-9a-fA-F]{6}$/.test(raw)) {
+            commitCustomRoleColor(normalized, { immediateSave: false });
+          }
+        });
+        hexInput.addEventListener('change', (ev) => {
+          const normalized = normalizeHexColor(ev.target.value, '');
+          if (normalized) {
+            ev.target.value = normalized;
+            commitCustomRoleColor(normalized, { immediateSave: true });
+          } else {
+            const colors = getCtActiveColors();
+            ev.target.value = normalizeHexColor(colors[ctActiveRole], '#F472B6');
+            showToast('Use um código Hex válido (ex: #818CF8).');
+          }
+        });
+      }
       document.querySelectorAll('[data-density-pick]').forEach(btn => {
         btn.addEventListener('click', () => {
           ensureUiPrefs(state);
